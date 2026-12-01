@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="职向 2.3 的本机档案、微信账号绑定、加密中转和购买说明。">
+<title>职向 2.3 隐私说明</title>
+<style>
+  :root { color: #172742; background: #f3f7ff; font-family: system-ui, "Microsoft YaHei", sans-serif; font-size: 16px; }
+  body { margin: 0; }
+  main { box-sizing: border-box; width: min(100% - 2rem, 48rem); margin: clamp(1rem, 6vw, 4rem) auto; padding: clamp(1.25rem, 5vw, 3rem); background: #fff; border: 1px solid #dce6f8; border-radius: 1.5rem; }
+  h1 { margin: 0 0 0.5rem; font-size: clamp(1.6rem, 5vw, 2.2rem); line-height: 1.25; }
+  h2 { font-size: 1.14rem; margin: 1.7rem 0 0.35rem; }
+  p { margin: 0.4rem 0; line-height: 1.7; overflow-wrap: anywhere; }
+  .date { color: #4b617d; }
+  a { color: #224aa3; }
+</style>
+</head>
+<body>
+<main>
+  <h1>职向 2.3 隐私说明</h1>
+  <p class="date">更新日期 2026 年 12 月 1 日</p>
+  <p>职向帮助你在本机管理简历、求职投递、日历提醒和简历版本，并在浏览器中由你确认后填写招聘表单。你可以在「我的」或插件设置中查看本机档案恢复码、导出加密备份、锁定本机档案和解绑插件。</p>
+  <h2>本机档案与在线传输</h2>
+  <p>简历字段、投递、日历、简历版本和修改历史以加密档案的形式保存在使用它们的设备上。备份也是密文。档案恢复码用于在设备上解密，请分开保存密文文件和恢复码。每次在线传输由你发起并确认接收。传输前，两端核对设备安全码。中转服务只接收端到端密文、加密回执及在线路由所需的设备 ID、传输 ID、在线状态与数据长度。档案密文最多在服务进程内存等待 90 秒。接收或拒绝、取消传输及解绑时会提前清除对应密文。</p>
+  <h2>微信登录与设备绑定</h2>
+  <p>微信小程序通过微信临时登录凭证验证身份。服务保存 AppID、微信 OpenID 的摘要与职向内部身份映射、设备 ID、设备名、公钥及授权令牌摘要，用于识别同一档案所属的微信身份和撤销设备授权。微信授权有效期 30 天，插件授权有效期 90 天。解绑可提前撤销插件授权。短码有效期五分钟。微信临时登录凭证与短码的摘要会短暂保留，用于拦截重放。解绑后，本机档案仍可以使用恢复码解锁。</p>
+  <h2>网页与购买</h2>
+  <p>插件只在你主动调用对应功能时处理当前招聘页面。基础简历和一键填写免费使用。网页补录复用与多岗位简历版本需要付费授权。插件内展示收款码，付款和凭证由支付平台及客服人工处理。插件在本机校验设备授权码。</p>
+  <p>如需询问数据处理方式，可通过插件购买区显示的客服邮箱联系运营者。</p>
+</main>
+</body>
+</html>
